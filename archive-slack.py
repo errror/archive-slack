@@ -149,7 +149,7 @@ def fetchChannels(channels, _type, subdir):
         name = ''
         if _type == 'im':
             name = channels[c]['user']
-            if name != 'USLACKBOT':
+            if name not in ['USLACKBOT', 'USLACK']:
                 name = USERS[name]['name']
         else:
             name = channels[c]['name']
